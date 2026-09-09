@@ -26,6 +26,6 @@ DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,recaptcha.net
 
 ## Rednote
-DOMAIN-SUFFIX,rnote.com
-DOMAIN-SUFFIX,xiaohongshu.com
+# DOMAIN-SUFFIX,rnote.com
+# DOMAIN-SUFFIX,xiaohongshu.com
 # -------- custom-proxy end ---------
