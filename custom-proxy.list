@@ -26,6 +26,30 @@ DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,recaptcha.net
 
 ## Rednote
-# DOMAIN-SUFFIX,rnote.com
-# DOMAIN-SUFFIX,xiaohongshu.com
+### xiaohongshu
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xhscdn.net
+DOMAIN-SUFFIX,xhsrcdn.com
+DOMAIN-SUFFIX,xhslink.com
+DOMAIN-SUFFIX,xhslink.cn
+DOMAIN-SUFFIX,xhsurl.com
+DOMAIN-SUFFIX,xhsurl.cn
+DOMAIN-SUFFIX,redelight.cn
+DOMAIN-SUFFIX,redelight.info
+DOMAIN-SUFFIX,redelight.com.cn
+DOMAIN-SUFFIX,xhssys.cn
+DOMAIN-SUFFIX,xhssys.com
+DOMAIN-SUFFIX,xhsredcdn.com
+DOMAIN-SUFFIX,cdnxhs.com
+DOMAIN-SUFFIX,yuukoo.com.cn
+DOMAIN-SUFFIX,hongyunlogistics.com
+DOMAIN-SUFFIX,askdiandian.com
+DOMAIN-SUFFIX,diandianlife.top
+DOMAIN-SUFFIX,xn--1jqv64ax40a.com
+### rednote
+DOMAIN-SUFFIX,rednote.com
+DOMAIN-SUFFIX,rednotecdn.com
+DOMAIN-SUFFIX,rnote.com
+DOMAIN-SUFFIX,rednote.life
 # -------- custom-proxy end ---------
